@@ -1,0 +1,9 @@
+__pycache__/
+.env.local
+.mypy_cache/
+.venv/
+.vscode/
+*.pyc
+coverage/
+dist/
+Thumbs.db

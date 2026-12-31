@@ -1,0 +1,1 @@
+Streams CSV rows from stdin into a local SQLite table and flushes line-buffered Prometheus counter metrics for inserted rows and parse errors.
